@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">RentLedger</title>
+  <desc id="desc">A teal house and ledger mark with a gold rupee symbol.</desc>
+  <rect width="96" height="96" rx="22" fill="#0b1220"/>
+  <path d="M19 43 48 20l29 23v31a5 5 0 0 1-5 5H24a5 5 0 0 1-5-5Z" fill="none" stroke="#38c9b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M37 48h22M37 56h17" fill="none" stroke="#e9eef5" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="61" cy="65" r="13" fill="#f3b84b"/>
+  <path d="M55 60h12M55 64h12l-10 8M60 58c3 0 5 2 5 5s-2 5-5 5" fill="none" stroke="#0b1220" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+</svg>
